@@ -1,0 +1,4 @@
+.DS_Store
+Thumbs.db
+.sfdx/
+node_modules/
